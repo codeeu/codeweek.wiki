@@ -12,9 +12,11 @@ On this data, you need to expose the following fields:
 * Activity Type (Online and open, Online and private, Offline and open, Offline and private)
 * Description of the Activity
 * Address
-* Country (I guess it will always be AT)
+* Country
 * Start Date
 * End Date
+* Longitude
+* Latitude
  
 **Optional Fields** 
 * Audience (Pre-school children, Elementary school students, High school students, Graduate students, Post graduate students, Employed adults, Unemployed adults, Other )
@@ -25,5 +27,5 @@ On this data, you need to expose the following fields:
 * Image (path to an image)
 
 # Step 2
-Create a ticket on Github to notify us your desire of linking your data. Good name for the ticket would be: Collaboration with <YOUR WEBSITE>.
+Create a ticket on Github to notify us your desire of linking your data. Good name for the ticket would be: Collaboration with <YOUR WEBSITE>. There we can discuss about the fields you can expose and the ones you can't and create a custom solution for you.
  
