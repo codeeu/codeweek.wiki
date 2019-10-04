@@ -26,6 +26,8 @@ On this data, you need to expose the following fields:
 * Tags (comma separated list of tags)
 * Image (path to an image)
 
+You can use this template [Excel File](https://codeweek-s3.s3-eu-west-1.amazonaws.com/docs/events.xlsx) to get started.
+
 # Step 2
 [Create a Github Ticket](https://github.com/codeeu/codeweek/issues/new) to notify us your desire of linking your data. Good name for the ticket would be: Collaboration with <YOUR WEBSITE>. There we can discuss about the fields you can expose and the ones you can't and create a custom solution for you.
  
