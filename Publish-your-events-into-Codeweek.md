@@ -8,7 +8,7 @@ On this data, you need to expose the following fields:
 * Organizer Email
 * Activity Title
 * School Name
-* Type of Organisation (I suppose this will be school)
+* Type of Organisation
 * Activity Type (Online and open, Online and private, Offline and open, Offline and private)
 * Description of the Activity
 * Address **(not mandatory if the event is online)**
