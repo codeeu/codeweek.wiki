@@ -5,7 +5,7 @@ Prepare a page listing all your events. It can be an API or an RSS Feed. It can 
 On this data, you need to expose the following fields:
 
 **Mandatory Fields:**
-* Organizer Email (education.at email)
+* Organizer Email
 * Activity Title
 * School Name
 * Type of Organisation (I suppose this will be school)
