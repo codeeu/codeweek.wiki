@@ -11,7 +11,7 @@ On this data, you need to expose the following fields:
 * Type of Organisation (I suppose this will be school)
 * Activity Type (Online and open, Online and private, Offline and open, Offline and private)
 * Description of the Activity
-* Address
+* Address **(not mandatory if the event is online)**
 * Country
 * Start Date
 * End Date
@@ -21,7 +21,7 @@ On this data, you need to expose the following fields:
 **Optional Fields** 
 * Audience (Pre-school children, Elementary school students, High school students, Graduate students, Post graduate students, Employed adults, Unemployed adults, Other )
 * Themes (Hardware, Robotics, Data manipulation and visualisation, Mobile app development, Web development, Basic programming concepts, Unplugged activities, Playful coding activities, Art and creativity, Visual/Block programming, Software development, Game design, Internet of things and wearable computing, 3D printing, Augmented reality, Artificial intelligence, Motivation and awareness raising, Promoting diversity, Other )
-* Organiser Website
+* Organiser Website **(mandatory if the activity type in open online)**
 * Public email (if the organizer wants to be contacted via a specific email bound to the specific event)
 * Tags (comma separated list of tags)
 * Image (path to an image)
