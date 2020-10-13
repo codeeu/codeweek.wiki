@@ -19,6 +19,7 @@ On this data, you need to expose the following fields:
 * Latitude
  
 **Optional Fields** 
+* Language of the activity
 * Audience (Pre-school children, Elementary school students, High school students, Graduate students, Post graduate students, Employed adults, Unemployed adults, Other )
 * Themes (Hardware, Robotics, Data manipulation and visualisation, Mobile app development, Web development, Basic programming concepts, Unplugged activities, Playful coding activities, Art and creativity, Visual/Block programming, Software development, Game design, Internet of things and wearable computing, 3D printing, Augmented reality, Artificial intelligence, Motivation and awareness raising, Promoting diversity, Other )
 * Organiser Website **(mandatory if the activity type in open online)**
