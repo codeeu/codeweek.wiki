@@ -30,5 +30,5 @@ On this data, you need to expose the following fields:
 You can use this template [Excel File](https://codeweek-s3.s3-eu-west-1.amazonaws.com/docs/events.xlsx) to get started.
 
 # Step 2
-[Create a Github Ticket](https://github.com/codeeu/codeweek/issues/new) to notify us your desire of linking your data. Good name for the ticket would be: Collaboration with <YOUR WEBSITE>. There we can discuss about the fields you can expose and the ones you can't and create a custom solution for you.
+[Create a Ticket here](mailto:support@matrixinteret.ie) to notify us of your desire to link your data. A good name for the ticket would be: Collaboration with <YOUR WEBSITE>. There we can discuss the fields you can expose and the ones you can't, and create a custom solution for you. to notify us your desire of linking your data. Good name for the ticket would be: Collaboration with <YOUR WEBSITE>. There we can discuss about the fields you can expose and the ones you can't and create a custom solution for you.
  
