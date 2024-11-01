@@ -30,5 +30,5 @@ On this data, you need to expose the following fields:
 You can use this template [Excel File](https://codeweek-s3.s3-eu-west-1.amazonaws.com/docs/events.xlsx) to get started.
 
 # Step 2
-[Create a Ticket here](mailto:support@matrixinteret.ie) to notify us of your desire to link your data. A good name for the ticket would be: Collaboration with <YOUR WEBSITE>. There we can discuss the fields you can expose and the ones you can't, and create a custom solution for you. to notify us your desire of linking your data. Good name for the ticket would be: Collaboration with <YOUR WEBSITE>. There we can discuss about the fields you can expose and the ones you can't and create a custom solution for you.
+[Create a Ticket here](mailto:support@matrixinteret.ie?subject=C4E%20-%20Bulk%20Activities%20Upload) to notify us of your desire to link your data. Please include a reference to 'Collaboration with <YOUR WEBSITE>' in the email body. There we can discuss the fields you can expose and the ones you can't, and create a custom solution for you.
  
