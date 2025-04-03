@@ -20,8 +20,36 @@ On this data, you need to expose the following fields:
  
 **Optional Fields** 
 * Language of the activity
-* Audience (Pre-school children, Elementary school students, High school students, Graduate students, Post graduate students, Employed adults, Unemployed adults, Other )
-* Themes (Hardware, Robotics, Data manipulation and visualisation, Mobile app development, Web development, Basic programming concepts, Unplugged activities, Playful coding activities, Art and creativity, Visual/Block programming, Software development, Game design, Internet of things and wearable computing, 3D printing, Augmented reality, Artificial intelligence, Motivation and awareness raising, Promoting diversity, Other )
+* Audience 
+1. * Pre-primary education
+2. * Primary school
+3. * Secondary school
+4. * Higher Education
+5. * Post graduate students
+6. * Employed adults
+7. * Unemployed adults
+8. * Other (see description)
+9. * Teachers
+* Themes 
+1. Basic programming concepts
+2. Web development
+3. Mobile app development
+4. Software development
+5. Data manipulation and visualisation
+6. Robotics
+7. Hardware
+8. Other
+9. Unplugged activities
+10. Playful coding activities
+11. Art and creativity
+12. Visual/Block programming
+13. Game design
+14. Internet of things and wearable computing
+15. 3D printing
+16. Augmented reality
+17. Artificial intelligence
+18. Motivation and awareness raising
+19. Promoting diversity
 * Organiser Website **(mandatory if the activity type in open online)**
 * Public email (if the organizer wants to be contacted via a specific email bound to the specific event)
 * Tags (comma separated list of tags)
