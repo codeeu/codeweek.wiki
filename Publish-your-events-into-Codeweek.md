@@ -11,7 +11,7 @@ On this data, you need to expose the following fields:
 * Type of Organisation
 * Activity Type (Online and open, Online and private, Offline and open, Offline and private)
 * Description of the Activity
-* Address **(not mandatory if the event is online)**
+* Address **(Comma seperated IDs:  match the ID to the number in the list below)**
 * Country
 * Start Date
 * End Date
@@ -20,7 +20,7 @@ On this data, you need to expose the following fields:
  
 **Optional Fields** 
 * Language of the activity
-* Audience - match the ID to the number in the list below
+* Audience - (Comma seperated IDs:  match the ID to the number in the list below)
 1. Pre-primary education
 2. Primary school
 3. Secondary school
