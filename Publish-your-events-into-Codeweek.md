@@ -11,7 +11,7 @@ On this data, you need to expose the following fields:
 * Type of Organisation
 * Activity Type (Online and open, Online and private, Offline and open, Offline and private)
 * Description of the Activity
-* Address **(Comma seperated IDs:  match the ID to the number in the list below)**
+* Address **(Optional : Not required if Activity is online)**
 * Country
 * Start Date
 * End Date
@@ -30,7 +30,7 @@ On this data, you need to expose the following fields:
 7. Unemployed adults
 8. Other (see description)
 9. Teachers
-* Themes  - match the ID to the number in the list below
+* Themes  - (Comma seperated IDs:  match the ID to the number in the list below)
 1. Basic programming concepts
 2. Web development
 3. Mobile app development
