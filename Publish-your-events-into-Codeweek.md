@@ -20,17 +20,17 @@ On this data, you need to expose the following fields:
  
 **Optional Fields** 
 * Language of the activity
-* Audience 
-1. * Pre-primary education
-2. * Primary school
-3. * Secondary school
-4. * Higher Education
-5. * Post graduate students
-6. * Employed adults
-7. * Unemployed adults
-8. * Other (see description)
-9. * Teachers
-* Themes 
+* Audience - match the ID to the number in the list below
+1. Pre-primary education
+2. Primary school
+3. Secondary school
+4. Higher Education
+5. Post graduate students
+6. Employed adults
+7. Unemployed adults
+8. Other (see description)
+9. Teachers
+* Themes  - match the ID to the number in the list below
 1. Basic programming concepts
 2. Web development
 3. Mobile app development
