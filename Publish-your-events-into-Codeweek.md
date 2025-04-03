@@ -11,7 +11,7 @@ On this data, you need to expose the following fields:
 * Type of Organisation
 * Activity Type (Online and open, Online and private, Offline and open, Offline and private)
 * Description of the Activity
-* Address **(ORequired if Activity is not online)**
+* Address **(Required if Activity is not online)**
 * Country
 * Start Date
 * End Date
