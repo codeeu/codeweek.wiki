@@ -7,7 +7,7 @@ On this data, you need to expose the following fields:
 **Mandatory Fields:**
 * Organizer Email
 * Activity Title
-* School Name
+* Name of Organisation
 * Type of Organisation
 * Activity Type (Online and open, Online and private, Offline and open, Offline and private)
 * Description of the Activity
