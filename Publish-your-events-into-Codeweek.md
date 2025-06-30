@@ -1,59 +1,99 @@
-### It is really easy to have your national events imported into Codeweek.eu website. All it take is 2 steps.
 
-# Step 1
-Prepare a page listing all your events. It can be an API or an RSS Feed. It can be single or multipage.
-On this data, you need to expose the following fields:
 
-**Mandatory Fields:**
-* Organizer Email
-* Activity Title
-* Name of Organisation
-* Type of Organisation
-* Activity Type (Online and open, Online and private, Offline and open, Offline and private)
-* Description of the Activity
-* Address **(not mandatory if the event is online)**
-* Country
-* Start Date
-* End Date
-* Longitude
-* Latitude
- 
-**Optional Fields** 
-* Language of the activity
-* Audience - **(Comma seperated IDs:  match the ID to the number in the list below)**
-1. Pre-primary education
-2. Primary school
-3. Secondary school
-4. Higher Education
-5. Post graduate students
-6. Employed adults
-7. Unemployed adults
-8. Other (see description)
-9. Teachers
-* Themes  - **(Comma seperated IDs:  match the ID to the number in the list below)**
-1. Basic programming concepts
-2. Web development
-3. Mobile app development
-4. Software development
-5. Data manipulation and visualisation
-6. Robotics
-7. Hardware
-8. Other
-9. Unplugged activities
-10. Playful coding activities
-11. Art and creativity
-12. Visual/Block programming
-13. Game design
-14. Internet of things and wearable computing
-15. 3D printing
-16. Augmented reality
-17. Artificial intelligence
-18. Motivation and awareness raising
-19. Promoting diversity
-* Organiser Website **(mandatory if the activity type in open online)**
-* Public email (if the organizer wants to be contacted via a specific email bound to the specific event)
-* Tags (comma separated list of tags)
-* Image (path to an image)
+## Import your national events into Codeweek.eu — how-to guide ✅
+
+You can easily import your national events into the Codeweek.eu website! The process is simple and takes just 2 steps.
+
+---
+
+### Step 1 — Prepare your event data
+
+👉 You need to provide your event data as an Excel file (CSV or XLSX). You can export this from your own system.
+
+* **Max:** 10,000 rows per sheet
+
+The file must contain the following columns:
+
+#### 🎯 Mandatory fields — Required Columns
+
+| Column Name in Excel | Example Value                                       | Important Notes                                                                      |
+| :------------------- | :-------------------------------------------------- | :----------------------------------------------------------------------------------- |
+| `activity_title`     | "Introduction to Coding"                            |                                                                                      |
+| `name_of_organisation` | "My School"                                         |                                                                                      |
+| `type_of_organisation` | "school", "library", "private business", "non profit", "other" |                                                                                      |
+| `activity_type`      | "open-online", "invite-online", "invite-in-person", "open-in-person", "other" |                                                                                      |
+| `description`        | "A playful introduction to Scratch"                 |                                                                                      |
+| `address`            | "Main street 12, Brussels"                          | If the event is online, leave this field blank.                                      |
+| `country`            | "BE"                                                | Use the 2-letter country code.                                                       |
+| `start_date`         | "2025-10-01 10:00"                                  | **IMPORTANT:** Please ensure you use the `YYYY-MM-DD HH:MM` format.                  |
+| `end_date`           | "2025-10-01 12:00"                                  | **IMPORTANT:** Please ensure you use the `YYYY-MM-DD HH:MM` format.                  |
+| `longitude`          | 4.3517                                              |                                                                                      |
+| `latitude`           | 50.8503                                             |                                                                                      |
+| `contact_email`      | "teacher@example.com"                               |                                                                                      |
+| `organiser_website`  | "[https://myschool.be](https://myschool.be)"                               | **Mandatory** if `activity_type` is "open-online". Please use the URL format (e.g., `https://example.com`) and not just text with a link. |
+
+#### 🛠️ Optional fields
+
+| Column Name in Excel | Example Value                                         | Notes                                                                     |
+| :------------------- | :---------------------------------------------------- | :------------------------------------------------------------------------ |
+| `language`           | "en", "fr", "de", etc.                                |                                                                           |
+| `audience_comma_separated_ids` | "1,2,3"                                               | Refer to the "🎓 Audience IDs" list below for available IDs.             |
+| `theme_comma_separated_ids` | "1,3,5"                                               | Refer to the "🎨 Theme IDs" list below for available IDs.                |
+| `tags`               | "Robotics,python,fun" etc.                            | Separate multiple tags with commas.                                       |
+| `image_path`         | "[https://example.com/image.jpg](https://example.com/image.jpg)"                       |                                                                           |
+| `recurring_event`    | "daily", "weekly", "monthly"                          |                                                                           |
+| `recurring_type`     | "consecutive", "individual"                           |                                                                           |
+| `duration`           | "0-1", "1-2", "2-4", "over-4"                         |                                                                           |
+| `participants_count` | Number value (e.g., 50)                               |                                                                           |
+| `males_count`        | Number value (e.g., 25)                               |                                                                           |
+| `females_count`      | Number value (e.g., 20)                               |                                                                           |
+| `other_count`        | Number value (e.g., 5)                                |                                                                           |
+| `is_extracurricular_event` | `TRUE` / `FALSE`                                      |                                                                           |
+| `is_standard_school_curriculum` | `TRUE` / `FALSE`                                      |                                                                           |
+| `is_use_resource`    | `TRUE` / `FALSE`                                      |                                                                           |
+| `activity_format`    | "coding-camp", "summer-camp", "weekend-course", "evening-course", "careerday", "university-visit", "coding-home", "code-week-challenge", "competition", "other" |                                                                           |
+| `ages`               | "under-5", "6-9", "10-12", "13-15", "16-18", "19-25", "over-25" |                                                                           |
+| `creator_id`         | Leave blank                                           | This field is for internal use.                                           |
+
+---
+
+#### 🎓 Audience IDs
+
+| ID | Audience                 |
+| :-- | :----------------------- |
+| 1 | Pre-school children      |
+| 2 | Elementary school students |
+| 3 | High school students     |
+| 4 | Graduate students        |
+| 5 | Post graduate students   |
+| 6 | Employed adults          |
+| 7 | Unemployed adults        |
+| 8 | Other                    |
+| 9 | Teachers                 |
+
+---
+
+#### 🎨 Theme IDs
+
+| ID | Theme                                   |
+| :-- | :-------------------------------------- |
+| 1 | Visual/Block Programming                |
+| 2 | Web, App & Software Development         |
+| 3 | Digital Careers & Learning Pathways     |
+| 4 | Digital Literacy & Soft Skills          |
+| 5 | Cybersecurity & Data                    |
+| 6 | Robotics, Drones & Smart Devices        |
+| 8 | Other                                   |
+| 9 | Unplugged & Playful Activities          |
+| 11 | Art & Creative Coding                   |
+| 13 | Game Design                             |
+| 14 | Internet of Things & Wearables          |
+| 16 | AR, VR & 3D Technologies                |
+| 17 | AI & Generative AI                      |
+| 18 | Awareness & Inspiration                 |
+| 19 | Promoting Diversity & Inclusion         |
+
+---
 
 You can use this template [Excel File](https://codeweek-s3.s3-eu-west-1.amazonaws.com/docs/events.xlsx) to get started.
 
