@@ -54,7 +54,8 @@ The file must contain the following columns:
 | `activity_format`    | "coding-camp", "summer-camp", "weekend-course", "evening-course", "careerday", "university-visit", "coding-home", "code-week-challenge", "competition", "other" |                                                                           |
 | `ages`               | "under-5", "6-9", "10-12", "13-15", "16-18", "19-25", "over-25" |                                                                           |
 | `creator_id`         | Leave blank                                           | This field is for internal use.                                           |
-
+| `codeweek_for_all_participation_code`         | cw20-xxxx                    | Code Week 4 All code                              |
+| `leading_teacher_tag`         | LV-MELNE-088,...                         | Leading teachers, check valid tags in create events page                       |
 ---
 
 #### 🎓 Audience IDs
