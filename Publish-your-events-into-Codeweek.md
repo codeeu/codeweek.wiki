@@ -96,7 +96,7 @@ The file must contain the following columns:
 
 ---
 
-You can use this template [Excel File](https://codeweek-s3.s3-eu-west-1.amazonaws.com/docs/events.xlsx) to get started.
+You can use this template [Excel File](https://codeweek-s3.s3.eu-west-1.amazonaws.com/docs/events.xlsx) to get started.
 
 # Step 2
 [Create a Ticket here](mailto:support@matrixinternet.ie?subject=C4E%20-%20Bulk%20Activities%20Upload) to notify us of your desire to link your data. Please include a reference to: **Collaboration with 'YOUR WEBSITE' in the email body**. There we can discuss the fields you can expose and the ones you can't, and create a custom solution for you.
