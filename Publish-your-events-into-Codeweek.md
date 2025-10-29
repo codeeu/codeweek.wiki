@@ -31,6 +31,10 @@ The file must contain the following columns:
 | `latitude`           | 50.8503                                             |                                                                                      |
 | `contact_email`      | "teacher@example.com"                               |                                                                                      |
 | `organiser_website`  | "[https://myschool.be](https://myschool.be)"                               | **Mandatory** if `activity_type` is "open-online". Please use the URL format (e.g., `https://example.com`) and not just text with a link. |
+| `participants_count` | Number value (e.g., 50)                               |                                                                           |
+| `males_count`        | Number value (e.g., 25)                               |                                                                           |
+| `females_count`      | Number value (e.g., 20)                               |                                                                           |
+| `other_count`        | Number value (e.g., 5)                                | 
 
 #### 🛠️ Optional fields
 
@@ -43,11 +47,7 @@ The file must contain the following columns:
 | `image_path`         | "[https://example.com/image.jpg](https://example.com/image.jpg)"                       |                                                                           |
 | `recurring_event`    | "daily", "weekly", "monthly"                          |                                                                           |
 | `recurring_type`     | "consecutive", "individual"                           |                                                                           |
-| `duration`           | "0-1", "1-2", "2-4", "over-4"                         |                                                                           |
-| `participants_count` | Number value (e.g., 50)                               |                                                                           |
-| `males_count`        | Number value (e.g., 25)                               |                                                                           |
-| `females_count`      | Number value (e.g., 20)                               |                                                                           |
-| `other_count`        | Number value (e.g., 5)                                |                                                                           |
+| `duration`           | "0-1", "1-2", "2-4", "over-4"                         |                                                                           |                                                                          |
 | `is_extracurricular_event` | `TRUE` / `FALSE`                                      |                                                                           |
 | `is_standard_school_curriculum` | `TRUE` / `FALSE`                                      |                                                                           |
 | `is_use_resource`    | `TRUE` / `FALSE`                                      |                                                                           |
