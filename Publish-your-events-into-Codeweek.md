@@ -32,9 +32,9 @@ The file must contain the following columns:
 | `contact_email`      | "teacher@example.com"                               |                                                                                      |
 | `organiser_website`  | "[https://myschool.be](https://myschool.be)"                               | **Mandatory** if `activity_type` is "open-online". Please use the URL format (e.g., `https://example.com`) and not just text with a link. |
 | `participants_count` | Number value (e.g., 50)                               |                                                                           |
-| `males_count`        | Number value (e.g., 25)                               |                                                                           |
-| `females_count`      | Number value (e.g., 20)                               |                                                                           |
-| `other_count`        | Number value (e.g., 5)                                | 
+| `males_count`        | Number value (e.g., 25)                               |   Even if Zero                                                                        |
+| `females_count`      | Number value (e.g., 20)                               |   Even if Zero                                                                        |
+| `other_count`        | Number value (e.g., 5)                                |   Even if Zero
 
 #### 🛠️ Optional fields
 
