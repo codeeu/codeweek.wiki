@@ -27,8 +27,8 @@ The file must contain the following columns:
 | `country`            | "BE"                                                | Use the 2-letter country code.                                                       |
 | `start_date`         | "2025-10-01 10:00"                                  | **IMPORTANT:** Please ensure you use the `YYYY-MM-DD HH:MM` format.                  |
 | `end_date`           | "2025-10-01 12:00"                                  | **IMPORTANT:** Please ensure you use the `YYYY-MM-DD HH:MM` format.                  |
-| `longitude`          | 4.3517                                              |                                                                                      |
-| `latitude`           | 50.8503                                             |                                                                                      |
+| `longitude`          | 4.3517                                              | plain decimal number without the degree symbol                                                                               |
+| `latitude`           | 50.8503                                             | plain decimal number without the degree symbol                                                                                     |
 | `contact_email`      | "teacher@example.com"                               |                                                                                      |
 | `organiser_website`  | "[https://myschool.be](https://myschool.be)"                               | **Mandatory** if `activity_type` is "open-online". Please use the URL format (e.g., `https://example.com`) and not just text with a link. |
 | `participants_count` | Number value (e.g., 50)                               |                                                                           |
